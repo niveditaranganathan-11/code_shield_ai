@@ -159,13 +159,21 @@
   line-height: 1.1;
   letter-spacing: 0.04em;
   text-transform: uppercase;
-  color: #fff;
+  color: #f1f5f9;
+  text-shadow:
+    0 0 6px rgba(255, 255, 255, 0.45),
+    0 0 16px rgba(147, 197, 253, 0.35),
+    0 2px 4px rgba(0, 0, 0, 0.85);
   margin-bottom: var(--space-6);
 }
 
 .hero-h1 .accent {
-  color: var(--color-primary);
+  color: #63b3ed;
   display: block;
+  text-shadow:
+    0 0 8px rgba(99, 179, 237, 0.5),
+    0 0 20px rgba(56, 189, 248, 0.35),
+    0 2px 4px rgba(0, 0, 0, 0.85);
 }
 
 .hero-sub {

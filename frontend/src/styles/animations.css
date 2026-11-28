@@ -155,6 +155,7 @@
 .text-roll {
   display: inline-block;
   perspective: 400px;
+  filter: drop-shadow(0 0 8px rgba(99, 179, 237, 0.25));
 }
 
 .text-roll-inner {
@@ -166,6 +167,7 @@
   display: inline-block;
   position: relative;
   transform-origin: center 60%;
+  transform-style: preserve-3d;
   /* animation triggered by JS adding .rolling class */
 }
 

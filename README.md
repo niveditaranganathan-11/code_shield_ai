@@ -2,6 +2,11 @@
 
 ![CodeShield AI Banner](frontend/src/assets/hero.png)
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://code-shield-ai-wheat.vercel.app)
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/niveditaranganathan-11/code_shield_ai)
+
+> 🌐 **Live Application:** [https://code-shield-ai-wheat.vercel.app](https://code-shield-ai-wheat.vercel.app)
+
 **CodeShield AI** is an intelligent security verification engine designed to protect software supply chains from **AI package hallucinations**, **slopsquatting**, and **typosquatting** in Python dependencies suggested by Generative AI assistants (Copilot, ChatGPT, Claude, Gemini, etc.).
 
 ---
@@ -38,7 +43,7 @@
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/niveditar25cs-beep/code_shield_ai.git
+   git clone https://github.com/niveditaranganathan-11/code_shield_ai.git
    cd code_shield_ai
    ```
 
@@ -84,9 +89,11 @@
 
 ## 🚀 Deployment on Vercel
 
+The live deployment is available at **[https://code-shield-ai-wheat.vercel.app](https://code-shield-ai-wheat.vercel.app)**.
+
 This repository is pre-configured for **Vercel** with a combined `vercel.json` routing configuration:
 
-1. Import `niveditar25cs-beep/code_shield_ai` into **[Vercel](https://vercel.com/new)**.
+1. Import `niveditaranganathan-11/code_shield_ai` into **[Vercel](https://vercel.com/new)**.
 2. Select **Vite** as Framework Preset.
 3. Deploy!
 
