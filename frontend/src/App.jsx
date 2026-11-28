@@ -1,6 +1,6 @@
 /**
  * App.jsx
- * CodeShield AI Main Application Layout
+ * CodeShield AI Main Application Layout (v1.0.1)
  */
 
 import Navbar from './components/Navbar';
@@ -12,6 +12,8 @@ import About from './components/About';
 import Footer from './components/Footer';
 import SiteBackground from './components/SiteBackground';
 import SectionDivider from './components/SectionDivider';
+
+export const APP_VERSION = '1.0.1';
 
 export default function App() {
   return (
